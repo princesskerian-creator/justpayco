@@ -1,0 +1,333 @@
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    /* border: solid red; */
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    position: relative;
+}
+
+.header-wrap header {
+    width: 100%;
+    height: 65px;
+    background-color: #1b1919;
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+    justify-content: space-between;
+    z-index: 5;
+}
+
+header .logo {
+    width: 300px;
+    color: #63cd32;
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+    cursor: context-menu;   
+}
+
+header .flyout-menu {
+    width: 200px;
+    font-size: 25px;
+    padding-top: 20px;
+    position: relative;
+    cursor: pointer;
+}
+
+.flyout-menu .nav-menu {
+    width: 160px;
+    height: auto;
+    background-color: #000000;
+    position: absolute;
+    right: 0;
+    top: 60px;
+    display: none;
+    padding: 20px;
+    z-index: 10;
+}
+
+.flyout-menu:hover .nav-menu {
+    display: block;
+    cursor: pointer;
+}
+
+.nav-menu li {
+    list-style: none;
+}
+
+.nav-menu a {
+    color: #63cd32;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-menu a:hover {
+    color: #ffffff;
+}
+
+aside {
+    width: 300px;
+    height: 100vh;
+    position: fixed;
+    top: 65px;
+    background-color: #153208;
+}
+
+aside ul {
+    padding: 20px;
+    display: block;
+}
+
+aside ul li {
+    list-style: none;
+    display: block;
+    padding: 20px 0;
+}
+
+aside ul li a {
+    color: #63cd32;
+    text-decoration: none;
+}
+
+aside ul li a:hover {
+    color: #ffffff;
+}
+
+aside .cta-btn {
+    display: block;
+    width: 75%;
+    margin: 25px auto;
+    text-align: center;
+    background-color: #63cd32;
+    border-radius: 25px;
+    padding: 20px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+aside .cta-btn a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+aside .cta-btn:hover {
+    background-color: #000000;
+}
+
+article {
+    display: block;
+    width: 78%;
+    background-color: #ffffff;
+    color: #000000;
+    position: absolute;
+    top: 65px;
+    left: 300px;
+    padding: 72px 0;
+    z-index: 3;
+}
+
+article .welcome {
+    width: 94%;
+    padding: 20px;
+    background-color: #e1e1e1;
+    color: #1b1919;
+    font-size: 30px;
+}
+
+article .welcome p {
+    font-size: 18px;
+}
+
+article .dashboard {
+    width: 95.5%;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.dashboard h4 {
+    font-size: 34px;
+    padding-bottom: 15px;
+}
+
+.dashboard p {
+    font-size: 20px;
+    padding-bottom: 15px;
+}
+
+.dashboard a {
+    text-decoration: none;
+    text-align: center;
+}
+
+a .btn {
+    color: #ffffff;
+}
+
+.dashboard .loans {
+    width: 30%;
+    background-color: #081132;
+    color: #859bed;
+    text-align: center;
+    padding: 50px 0;
+    border-radius: 30px;
+}
+.dashboard .savings {
+    width: 30%;
+    background-color: #57430b;
+    color: #eebf40;
+    text-align: center;
+    padding: 50px 0;
+    border-radius: 30px;
+}
+.dashboard .investments {
+    width: 30%;
+    background-color: #083216;
+    color: #859dcc;
+    text-align: center;
+    padding: 50px 0;
+    border-radius: 30px;
+}
+
+footer {
+    display: block;
+    width: 78%;
+    /* background-color: #000000; */
+    color: #ffffff;
+    position: fixed;
+    text-align: center;
+    bottom: 10px;
+    left: 300px;
+}
+
+/* Login Styles */
+.login-header-wrap {
+    width: 100%;
+    height: 100px;
+    background-color: #000000;
+}
+
+.login-header {
+    width: 85%;
+    margin: 0 auto;
+    text-align: center;
+    color: #63cd32;
+}
+
+.login-page-wrap {
+    background-color: #000000;
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+.login-page {
+    position:absolute;
+    background-color: #153208;
+    color: #63cd32;
+    padding: 20px;
+    border-radius: 25px;
+    width: 30%;
+    left: 35%;
+}
+
+.login-page h2 {
+    text-align: center;
+}
+
+.login-page input {
+    width: 95%;
+    padding: 8px;
+    font-size: 20px;
+}
+
+.login-page label {
+    color: #63cd32;
+}
+
+.login-page .login {
+    width: 200px;
+    padding: 10px;
+    text-align: center;
+    color: #153208;
+    background-color: #63cd32;
+    font-size: 20px;
+}
+
+.login-footer-wrap {
+    width: 100%;
+    height: 100px;
+    background-color: #000000;    
+    position: fixed;
+    bottom: 0;
+}
+
+.login-footer {
+    width: 85%;
+    margin: 0 auto;
+    text-align: center;
+    color: #63cd32;
+}
+
+/* Investment styles */
+
+.dashboard table {
+    width: 100%;
+    background-color: #e1e1e1;
+    color: #000000;
+    border-radius: 25px;
+}
+
+.dashboard table thead {
+    background-color: #000000;
+    color: #63cd32;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.dashboard table td,
+.dashboard table th {
+    padding: 12px;
+    text-align: center;
+}
+
+.btn {
+    background-color: #000000;
+    color: #63cd32;
+    padding: 10px;
+    border-radius: 20px;
+    text-align: center;
+    width: 150px;
+    margin: 20px auto;
+    cursor: pointer;
+}
+
+/* Profile Style */
+
+article .container {
+    width: 94%;
+    padding: 20px;
+    /* background-color: #e1e1e1; */
+}
+
+.container .profile-photo {
+    border: 2px solid #63cd32;
+    margin: 2px 30px;
+    padding: 10px 10px;
+    background-color: #e1e1e1;
+}
+
+.container img {
+    margin: 2px 30px;
+    width: 30%;
+    background-color: #b9b6b6;
+    border: 2px solid #214e0d;
+    border-radius: 100%;
+}
